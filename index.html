@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Forecast</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="weather-app">
+    <!-- Search Section -->
+    <div class="search-box">
+      <input type="text" id="city-input" placeholder="Enter city name">
+      <button id="search-btn">Search</button>
+    </div>
+
+    <!-- Weather Display Section -->
+    <div class="weather-card">
+      <h2 class="city">City Name</h2>
+      <img class="icon" src="https://openweathermap.org/img/wn/01d.png" alt="weather-icon">
+      <h1 class="temp">25°C</h1>
+      <p class="condition">Sunny</p>
+      <p class="humidity">Humidity: 60%</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
